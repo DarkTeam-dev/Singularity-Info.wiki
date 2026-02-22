@@ -58,7 +58,7 @@
 
 В итоге получается как-то так. На самом деле все пчёлы в этом сундуке - мусор, который не подходит для получения ресурсов из-за слишком большой фертильно и малой жизни и потому они хороши только для размножения, получения генов и скрещивания.
 
-![Сундук, в котором лежит большинство пчёл и их гены](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/gendustry-final-product.png)
+![Сундук, в котором лежит большинство пчёл и их гены](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gendustry-final-product.png)
 
 # Дополнительные советы
 1. Мы никогда не используем гены в шаблонах напрямую. Сначала делаем в `Genetic Transposer` его копию - потом вставляем в шаблон. Всегда должны оставаться чистые копии всех генов вне шаблона. Тут как с документами - оригиналы лежат в тумбочке, чужим людям навсегда отдаём только копии.
@@ -82,7 +82,7 @@
 
 # Cборка лаборатории пчёл
 
-![Скриншот мастерской, на котором видно расположение Gendustry механизмов](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/gendustry-bee-lab.jpg)
+![Скриншот мастерской, на котором видно расположение Gendustry механизмов](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gendustry-bee-lab.jpg)
 
 Механизмы слева-направо:
 
@@ -100,7 +100,7 @@
 Слева жидкостная труба идёт из Mutagen Producer в Advanced Mutatron
 Справа - все трубы ведут в Genetic Replicator
 
-# [__Шпаргалка__](https://docs.google.com/spreadsheets/d/15-fC9TaJSzIuBVK2q2rbpMbLfRivLP5p-zp_aiE183s) со списком пчёл и их предков
+# [__Шпаргалка__](https://docs.google.com/spreadsheets/d/e/2PACX-1vQQ2jvoamGPjxBfvQJXyE2IC1mhs1c8VqPqjQuS4dPspS9d_5JrHVIydW_T2oQVWS5iQpiSS04SF2x-/pubhtml) со списком пчёл и их предков
 Можно распечатать и вычеркивать тех, кого уже получили.
 
 # Пошаговый пример:
@@ -113,14 +113,14 @@
 7. Из неё + любой естественной выводим `Cultivated` (между прочим, эта пчела самая годная для получения мёда и воска, который нам нужен для производства промышленных сот).
 8. И так далее, пока не получим ту пчелу, которая нам необходима.
 
-![Цепочка скрещиваний до индустриальной пчелы](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/gendustry-bees-breeding.png)
+![Цепочка скрещиваний до индустриальной пчелы](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gendustry-bees-breeding.png)
 
 На самом деле их даже можно скрещивать без Гендастри, просто в ульях, но как видите на картинке - шансы получения нужной пчелы приблизительно 1/10.
 
 # Альтернативный пример:
 Вообще есть ещё один сценарий - просто разводим по мере того, что у нас получается. К примеру, в какой-то момент мы соединяем уже имеющиеся у нас `Industrious` и `Diligent`, получаем `Clay Queen`, закидываем её в улей, получаем в итоге ген глиняной пчелы. Теперь смотрим, что из неё можно получить (я делаю поиск по шпаргалке и мне подсвечиваются все варианты).
 
-![Поиск глиняной пчелы в шпаргалке на гуглодоках](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/gendustry-bees-clay.png)
+![Поиск глиняной пчелы в шпаргалке на гуглодоках](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gendustry-bees-clay.png)
 
 Ага, из выбора у нас - соединить её с `Marshy`, `Majestic`, `Diligent` и `Rural`. Первые три у нас есть и как результат - мы получаем `Slimeball`, `Copper` и `Tin` пчёлы, выходим в цепочку металов, а также запоминаем, что нам ещё не хватает `Rural` для выхода в угольную пчелу.
 
