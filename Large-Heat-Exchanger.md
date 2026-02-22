@@ -32,7 +32,7 @@ LHE может выдавать Steam или Superheated Steam. Типа пар�
 
 Если внутрь контроллера поместить сконфигурированную Integrated Circuit (интегральная схема), это снизит порог, при котором большой теплообменник производит перегретый пар. Каждая конфигурация схемы, которая больше больше 1, снижает порог перегретого пара на 150 литров за счет потери 1,5% эффективности.
 
-Посчитать и прикинуть, как поведёт себя большой теплообменник можно с помощью этой [эксель-таблички](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/LHE.xls)
+Посчитать и прикинуть, как поведёт себя большой теплообменник можно с помощью этой [эксель-таблички](https://docs.google.com/spreadsheets/d/e/2PACX-1vTLyfXgfze_dgp5WS41VHGSKI209TRH8nEJlfr0lgib5HUHJlqT_w13fARrzgolV1KRbPiaB4YBMYB_/pubhtml)
 
 ## Постройка
 

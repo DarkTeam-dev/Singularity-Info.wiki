@@ -9,5 +9,3 @@
 ![Пример взаимодействия с колодцем](https://i.imgur.com/r6nacY6.png)
 
 На данном примере обозначены четыре зоны жидкостей коренной породы разным цветом. В синей зоне обнаружена нефть (OIL), красной — вода (WATER), желтой и зеленой — не обнаружено воды или нефти, возможно, в этих зонах находится иной тип жидкости.
-
-[src](https://github.com/IdealIndustrial/GT5Unofficial/blob/IIA-dev/src/main/java/gregtech/common/tileentities/machines/basic/GT_MetaTileEntity_Well.java)
