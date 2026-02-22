@@ -1,7 +1,6 @@
 **Wiki**
 
 * [Home](https://github.com/DarkTeam-dev/Singularity-Info/wiki)
-* [Квесты](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Quests)
 * [Электричество](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Electricity)
 * [Генерация руд](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Ore-Generation)
 * [Чистая комната](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Clean-Room)
