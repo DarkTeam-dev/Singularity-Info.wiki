@@ -51,4 +51,4 @@ Clean Room (Чистая комната) - Многоблочная структ
 | Один вентилятор очищает внутренний куб на 1%, тик   |  16  |  8   |  4   |  2   |  1   |  0,5  |
 | Один вентилятор очищает внутренний куб на 100% за, сек |  80  |  40  |  20  |  10  |  5   |  2,5  |
 
-Затраты на содержание чистой комнаты в зависимости от размеров можно вычислить с помощью **[этой таблицы](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info.github.io/main/wiki/clean-room.xls)**.
+Затраты на содержание чистой комнаты в зависимости от размеров можно вычислить с помощью **[этой таблицы](https://docs.google.com/spreadsheets/d/e/2PACX-1vRRQfslHNKEqnYrbEaoTr2wynDJBWTI4v0jK0JJVpnHW2cVGl09cVXnHS5UX1m_IF5RKiRax0yYkwf_/pubhtml)**.
