@@ -63,7 +63,7 @@
 
 ![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-small.jpg)
 
-# [Двойная башня](https://github.com/IdealIndustrial/GT5Unofficial/wiki/Tower-MultiController.-Medium)
+# [Двойная башня](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Medium)
 Оптимальный вариант. Несколько магистралей, что позволяет не экономить каналы. Построена по тем же принципам, что и предыдущая - по бокам от неё выходят толстые кабели в туннели, а все "архивы" собираются через верх.
 
 Преимущества:
