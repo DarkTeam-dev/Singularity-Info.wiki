@@ -24,7 +24,7 @@ Oil Drilling Rig требует буровые трубы для бурения 
 | Длительность 1 операции выкачивания, т | 80 | 40 | 20 |
 | Frame Box | Steel Frame Box | Titanium Frame Box | Tungstensteel Frame Box |
 | Machine Casing | Solid Steel Machine Casing | Stable Titanium Machine Casing | Robust Tungstensteel Machine Casing |
-| Фото | ![ODR1](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr1.jpg) | ![ODR2](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr2.jpg) | ![ODR3](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/odr3.jpg) |
+| Фото | ![ODR1](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/odr1.jpg) | ![ODR2](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/odr2.jpg) | ![ODR3](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/odr3.jpg) |
 
 Повышение тира Energy Hatch'а позволяет увеличить суммарный объём выкаченной жидкости за счёт того, что в Output Hatch будет поставляться больше жидкости, а объём потребления месторождения останется прежним.
 

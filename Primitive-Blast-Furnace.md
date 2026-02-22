@@ -3,7 +3,7 @@ Primitive Blast Furnace (примитивная доменная печь) - м�
 ### Постройка
 Для постройки требует сам главный блок печи, который называется Bricked Blast Furnace, и 32 Firebricks. Размер 3x3 и по высоте 4 блока. Основание состоит из 9 блоков Firebricks. Центр остальных 3 этажей оставляется пустым. По середине одной из сторон на втором уровне ставится контроллер-блок печи.  Будьте внимательны, Bricked Blast Furnace и Firebricks не ломаются киркой и снимаются только гаечным ключом (Wrench) или электрическим гаечным ключом мода Gregtech.
 
-![примитивная доменная печь](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/bricked-blast-furnace.jpg)
+![примитивная доменная печь](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/bricked-blast-furnace.jpg)
 
 ### Рецепты
 

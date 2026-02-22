@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/0cRS4n9/ore-plant.png" align="left">  Primitive Mine Digger - (Англ. Примитивный Шахтокопатель) - Одноблочный механизм бронзового века предназначенный для проведения геологической разведки расположения жил квадратногнездовым методом в модификации GregTech при помощи мышечной силы игрока.
+<img src="https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gui1.png" align="left">  Primitive Mine Digger - (Англ. Примитивный Шахтокопатель) - Одноблочный механизм бронзового века предназначенный для проведения геологической разведки расположения жил квадратногнездовым методом в модификации GregTech при помощи мышечной силы игрока.
 
 Впервые добавлен в сборку в версии 1.19.0
 
@@ -20,7 +20,7 @@
 Потребляет много физической силы - вы проголодаетесь
 
 #### Крафт:
-![Крафт механизма](https://i.ibb.co/gZCJqMn/image.png)
+![Крафт механизма](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gui2.png)
 - Бронзовый корпус х1
 - Каменная шестерня х4
 - Лестница х2
@@ -35,7 +35,9 @@
 - IV - Кнопка применения силы
 
 ### <a id="primitive1"> Примитивный бур
-![Кремний и кузнечный молот](https://i.ibb.co/JFTrnjR/image.png)
+![Кремний и кузнечный молот](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/gui3.png)
 
 Необходим для работы Primitive Small Ore Miner и Primitive Mine Digger.
 Делается из Flint (Кремний). В крафте используется инструмент Hammer (Кузнечный молот)
+
+

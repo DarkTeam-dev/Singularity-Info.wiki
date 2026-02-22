@@ -17,4 +17,4 @@
 
 В среднем кольце (в любом его месте) - ещё один **Input Hatch**, но уже для пара или водорода.
 
-![Oil Cracking Unit](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/oil-cracking-unit.jpg)
+![Oil Cracking Unit](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/oil-cracking-unit.jpg)
