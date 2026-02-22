@@ -4,15 +4,15 @@
 
 Итак, у контроллера из каждой стороны можно забрать по 32 канала. Несколько контроллеров стоящих рядом - объединяются.
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/controller-5-branches.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/controller-5-branches.jpg)
 
 Но не стоит спешить - ведь, замкнутые контроллеры перестают работать (это можно увидеть по потухшему свечению)
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/error-conflict.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/error-conflict.jpg)
 
 А линия из контроллеров больше семи - отрубит всю машину и заставит её гореть красным цветом.
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/error-long.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/error-long.jpg)
 
 Каналов нужно очень много (тысячи под конец игры) и разводить по всей базе десятки Dense-кабелей, конечно, не очень приятно. Потому на помощь приходят...
 
@@ -26,20 +26,20 @@
 
 У каждого интерфейса есть две стороны - "разъём" и "лицо" и их нельзя путать. "Лицо" используется для получения из контроллера 32 несжатых каналов, а разъём - получает и отправляет по магистрали один "архив". Важно - "лицо" можно и нужно подключать к Dense-кабелю, в то время как "Разъём" подключиться только к любому тонкому. Эти тонкие потом собираются в толстые и образуют магистрали.
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/face-connector.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/face-connector.jpg)
 
 Другой важный момент - туннели не передают архивы друг другу. Потому туннели не соединяются между собой каналами. Все тунели передают архив и соединяются только с контроллером. На картинке видно, что к контроллеру идёт два канала - от каждого из тунелей. 
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/highway-bad.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/highway-bad.jpg)
 
 Потому если подключать оба тунеля на одну магистраль - она сможет обеспечить только 16 соединений или 512 каналов. А значит, при сборе мультиконтроллера стоит учитывать эту особенность. Магистраль, которая разводит архивы по базе должна выходить из одной стороны контроллера, а собранные архивы должны попадать в другую сторону контроллера.
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/highway-good.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/highway-good.jpg)
 
 
 Зная эти принципы мы можем создать самую дешёвую МЕ-сеть. В ней один контроллер, из которого магистраль уходит вниз, 4 ветки выходят из каждой стороны, отправляются в туннели и это всё собирается сверху.
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/network.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/network.jpg)
 
 К сожалению, хотя этот способ очень простой - он подойдёт только для самого старта или дополнительной мелкой базы, т.к. не позволяет расширяться. И тут на помощь нам придут башенные мультиконтроллеры. Они простые, понятные, с лёгким доступом к туннелям, возможностью повесить табличку с названием каждой ветки и легко расширяются.
 
@@ -61,7 +61,7 @@
 
 [Пошаговая инструкция →](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Small)
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-small.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/options-small.jpg)
 
 # [Двойная башня](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Medium)
 Оптимальный вариант. Несколько магистралей, что позволяет не экономить каналы. Построена по тем же принципам, что и предыдущая - по бокам от неё выходят толстые кабели в туннели, а все "архивы" собираются через верх.
@@ -79,7 +79,7 @@
 
 [Пошаговая инструкция →](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Medium)
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-medium.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/options-medium.jpg)
 
 # [Максимальная башня](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Big)
 Для тех, кто не хочет ограничений. Много магистралей и много каналов. Те же принципы, что и раньше.
@@ -101,4 +101,4 @@
 
 [Пошаговая инструкция →](https://github.com/DarkTeam-dev/Singularity-Info/wiki/Tower-MultiController.-Big)
 
-![](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/me-tunnels/theory/options-big.jpg)
+![](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/options-big.jpg)
