@@ -25,9 +25,9 @@ Clean Room (Чистая комната) - Многоблочная структ
  
 Ребра состоят только из **Plascrete** блоков.
 
-<img src="https://i.ibb.co/8BdByN9/2024-05-27-22-34-30.png" alt="Clean Room" border="0">
+<img src="https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/clean_room1.png" alt="Clean Room" border="0">
 
-<img src="https://i.ibb.co/Jsn9VG9/2024-05-27-22-40-42.png" alt="2024-05-27-22-40-42" border="0">  
+<img src="https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info/refs/heads/main/img/clean_room2.png" alt="2024-05-27-22-40-42" border="0">  
 
 Контроллер располагается в центре структуры на крыше и крыша заполняется фильтрующим корпусом механизма.  
 Если размеры основания комнаты 3х3 фильтрующий корпус не требуется.  
@@ -51,4 +51,4 @@ Clean Room (Чистая комната) - Многоблочная структ
 | Один вентилятор очищает внутренний куб на 1%, тик   |  16  |  8   |  4   |  2   |  1   |  0,5  |
 | Один вентилятор очищает внутренний куб на 100% за, сек |  80  |  40  |  20  |  10  |  5   |  2,5  |
 
-Затраты на содержание чистой комнаты в зависимости от размеров можно вычислить с помощью **[этой таблицы](https://raw.githubusercontent.com/IdealIndustrial/IdealIndustrial.github.io/main/wiki/clean-room.xls)**.
+Затраты на содержание чистой комнаты в зависимости от размеров можно вычислить с помощью **[этой таблицы](https://raw.githubusercontent.com/DarkTeam-dev/Singularity-Info.github.io/main/wiki/clean-room.xls)**.
